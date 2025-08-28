@@ -1,0 +1,17 @@
+# 基本情報技術者試験（FE）科目B試験対策 - Python実行環境
+# Python 3.8以上を推奨
+
+# データ処理・可視化
+numpy>=1.21.0
+matplotlib>=3.5.0
+
+# 開発・テスト支援
+pytest>=7.0.0
+black>=22.0.0
+
+# コードの実行とタイマー計測用
+psutil>=5.8.0
+
+# Jupyter Notebook（オプション - 学習ノート作成用）
+jupyter>=1.0.0
+ipykernel>=6.0.0
