@@ -1,8 +1,19 @@
-# 基本情報技術者試験（FE）科目B試験対策
+# 基本情報技術者試験（FE）科目B試験対策 + 応用情報技術者試験（AP）準備
 
 ## 概要
 
-このリポジトリは、**基本情報技術者試験（FE）の科目B試験対策**のための問題集と回答を記録・管理するためのリポジトリです。
+このリポジトリは、**基本情報技術者試験（FE）の科目B試験対策**と**応用情報技術者試験（AP）準備**のための問題集と回答を記録・管理するためのリポジトリです。
+
+## 🎯 学習レベル別の活用方法
+
+### **レベル1：FE試験対策**
+- 疑似言語の読解・空欄補完（最重要）
+- `problems/`、`answers/` フォルダで基礎学習
+
+### **レベル2：AP試験準備**
+- Python実装スキルの習得（重要）
+- `python_code/` フォルダで実装力強化
+- アルゴリズムの実装練習
 
 ### 科目B試験（旧午後試験）の特徴
 
@@ -20,8 +31,8 @@
 FE/
 ├── README.md
 ├── simple_setup.md          # 🎯 pip不要！FE試験対策（推奨）
-├── requirements.txt          # Python環境設定（開発者向け）
-├── python_setup.md          # Python環境構築ガイド（開発者向け）
+├── python_setup.md          # Python環境構築ガイド（開発者向け・FE試験には不要）
+├── requirements.txt          # Python環境設定（開発者向け・FE試験には不要）
 ├── utils/                   # 共通ユーティリティ
 │   └── timer.py            # 実行時間測定ツール
 ├── search/                  # 探索系アルゴリズム
@@ -76,26 +87,27 @@ FE/
    pip install -r requirements.txt
    ```
 
-2. **問題解答の手順**
+2. **最適な問題解答手順**
    - 各分野（`search/`, `sort/`, `numeric/`など）を選択
-   - `problems/` フォルダから問題を選択
-   - 疑似言語ベースの問題を理解・解答
-   - `answers/` フォルダで解答・解説を確認
-   - 理解を深めるため `python_code/` の実装例を確認・実行
+   - `problems/` フォルダから疑似言語問題を読む
+   - **疑似言語をPythonで実装してみる**（重要！）
+   - 実行して動作を確認・理解を深める
+   - `answers/` フォルダで正解を確認
+   - `python_code/` の模範実装と比較
 
 3. **Python実装例の実行**
 
-   ### 🎯 シンプル版（pip不要）
+   ### 🎯 FE試験対策（シンプル版・pip不要）
    ```bash
-   # 外部ライブラリ不要！標準ライブラリのみ
+   # 疑似言語理解の補助として
    python3 search/python_code/linear_search_simple.py
    python3 sort/python_code/bubble_sort_simple.py
    python3 numeric/python_code/fibonacci_simple.py
    ```
 
-   ### 📚 フル機能版
+   ### 🚀 AP試験準備（実装スキル強化版）
    ```bash
-   # タイマー機能付き（utilsフォルダ使用）
+   # 実際のプログラミング力を身につける
    python3 search/python_code/linear_search.py
    python3 sort/python_code/bubble_sort.py
    python3 numeric/python_code/fibonacci.py
